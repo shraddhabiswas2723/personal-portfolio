@@ -9,7 +9,7 @@ window.PROFILE_DATA = {
     headline: "Policy enforcement, risk investigations and compliance auditing · ex-Amazon",
     location: "Hyderabad, Telangana",
     email: "shraddhabiswas2723@gmail.com",
-    phone: "+91 8639627073",
+    phone: "+91 8919648293",
     linkedin: "https://www.linkedin.com/in/shraddha-biswas-20b2a324a",
     summary:
       "Compliance and operations professional with 3+ years at Amazon and in technical support, all in Hyderabad. " +
@@ -771,7 +771,7 @@ window.PROFILE_DATA = {
   // Your current resume (PDF), used to score it against each role.
   resumeText: [
     "SHRADDHA BISWAS",
-    "Hyderabad, Telangana, India | +91 8639627073 | shraddhabiswas2723@gmail.com | LinkedIn: shorturl.at/YKvUb",
+    "Hyderabad, Telangana, India | +91 8919648293 | shraddhabiswas2723@gmail.com | LinkedIn: shorturl.at/YKvUb",
     "PROFESSIONAL SUMMARY",
     "Compliance and operations professional with 3+ years of experience auditing high-volume transactions, mitigating operational risk, and enforcing strict policy standards at a global e-commerce leader (Amazon). Proven track record of conducting root-cause analyses, resolving complex seller escalations within aggressive SLAs, and driving cross-functional process improvements. Actively expanding capabilities into AI Governance, Responsible AI frameworks, and Prompt Engineering to transition traditional audit discipline into next-generation algorithmic, content safety, and policy compliance operations.",
     "CORE SKILLS",
