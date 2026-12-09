@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:54:48.847Z",
+ "updated": "2026-12-09T06:58:20.047Z",
  "sources": [
   {
    "name": "Amazon",
@@ -24,15 +24,13 @@
   },
   {
    "name": "DBS Tech India",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 2
   },
   {
    "name": "Teleperformance",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 4
   },
   {
    "name": "Concentrix",
@@ -41,8 +39,9 @@
   },
   {
    "name": "State Street",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "Novartis",
@@ -159,23 +158,6 @@
    "firstSeen": "2026-12-09"
   },
   {
-   "id": "workday:R-798882",
-   "title": "Anti-Money Laundering - Senior Associate",
-   "company": "State Street",
-   "companyId": "statestreet",
-   "location": "2 Locations · /job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
-   "languages": [],
-   "area": "knowledgecity",
-   "areaFrom": "company",
-   "posted": "2026-12-08",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
-   "roleId": "aml",
-   "source": "workday",
-   "years": null,
-   "openings": 1,
-   "firstSeen": "2026-10-23"
-  },
-  {
    "id": "capgemini:543891-en_GB_SAPBTP",
    "title": "Application Packaging",
    "company": "Capgemini",
@@ -192,6 +174,23 @@
    "ai": "title",
    "openings": 1,
    "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "workday:R-798882",
+   "title": "Anti-Money Laundering - Senior Associate",
+   "company": "State Street",
+   "companyId": "statestreet",
+   "location": "2 Locations · /job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
+   "languages": [],
+   "area": "knowledgecity",
+   "areaFrom": "company",
+   "posted": "2026-12-08",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
+   "roleId": "aml",
+   "source": "workday",
+   "years": null,
+   "openings": 1,
+   "firstSeen": "2026-10-23"
   },
   {
    "id": "amazon:10611100",
@@ -458,6 +457,23 @@
    "years": null,
    "openings": 2,
    "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "workday:WD88434",
+   "title": "Associate, Data Analyst / Business Analyst, Data Chapter",
+   "company": "DBS Tech India",
+   "companyId": "dbs",
+   "location": "Hyderabad - DTI Waverock SEZ · /job/Hyderabad---DTI-Waverock-SEZ/Associate--Data-Analyst---Business-Analyst--Data-Chapter_WD88434",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "posting",
+   "posted": "2026-11-21",
+   "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Data-Analyst---Business-Analyst--Data-Chapter_WD88434",
+   "roleId": "ops",
+   "source": "workday",
+   "years": null,
+   "openings": 1,
+   "firstSeen": "2026-12-09"
   },
   {
    "id": "amazon:10606883",
