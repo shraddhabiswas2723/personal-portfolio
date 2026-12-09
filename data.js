@@ -18,17 +18,6 @@ window.PROFILE_DATA = {
       "Responsible AI, prompt engineering and Claude Code.",
   },
 
-  // The break since March 2026, shown on every resume under PROFESSIONAL DEVELOPMENT.
-  development: {
-    title: "Independent Upskilling (Career Break)",
-    place: "Hyderabad",
-    start: "Mar 2026",
-    end: "Present",
-    points: [
-      "Developed skills in AI safety, Responsible AI and prompt engineering, built AI workflows and websites with Claude Code (no-code), and completed the Lean Six Sigma Yellow Belt (AIGPE).",
-    ],
-  },
-
   // The universal resume on Resume & ATS: one complete version for any job, not tailored to a role.
   // It lists every certificate in the learning log, including ones the role resumes leave out,
   // except those kept for one role's resume (`resumeOnlyFor`) or kept off every resume (`onResume: false`).

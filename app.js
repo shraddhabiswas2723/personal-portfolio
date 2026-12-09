@@ -496,12 +496,6 @@
       lines.push("");
     });
 
-    var dev = DATA.development;
-    lines.push("PROFESSIONAL DEVELOPMENT");
-    lines.push(dev.title + " | " + dev.place + " | " + dev.start + " – " + dev.end);
-    dev.points.forEach(function (pt) { lines.push("• " + pt); });
-    lines.push("");
-
     var projects = allProjects();
     if (projects.length) {
       lines.push("PROJECTS");
@@ -1765,7 +1759,7 @@
     // If any job line is too long to share a line with its dates, stack every job's employer under its title.
     var stacked = false, inJobs = false;
     lines.slice(3).forEach(function (l) {
-      if (/^[A-Z][A-Z &]{3,}$/.test(l.trim())) inJobs = l.trim() === "WORK EXPERIENCE" || l.trim() === "PROFESSIONAL DEVELOPMENT";
+      if (/^[A-Z][A-Z &]{3,}$/.test(l.trim())) inJobs = l.trim() === "WORK EXPERIENCE";
       var parts = l.split(" | ");
       if (!inJobs || parts.length !== 3) return;
       setFont("bold");
