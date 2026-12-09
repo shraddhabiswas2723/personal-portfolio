@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T09:27:47.192Z",
+ "updated": "2026-12-09T06:54:48.847Z",
  "sources": [
   {
    "name": "Amazon",
    "ok": true,
-   "count": 56
+   "count": 57
   },
   {
    "name": "Microsoft",
@@ -18,8 +18,9 @@
   },
   {
    "name": "The Hartford",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "DBS Tech India",
@@ -29,14 +30,14 @@
   },
   {
    "name": "Teleperformance",
-   "ok": true,
-   "count": 4
-  },
-  {
-   "name": "Concentrix",
    "ok": false,
    "count": 0,
    "error": "HTTP 429"
+  },
+  {
+   "name": "Concentrix",
+   "ok": true,
+   "count": 0
   },
   {
    "name": "State Street",
@@ -77,8 +78,9 @@
   },
   {
    "name": "JPMorgan Chase",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 302"
   },
   {
    "name": "Google",
@@ -98,26 +100,98 @@
   {
    "name": "Capgemini",
    "ok": true,
-   "count": 0
+   "count": 1
   }
  ],
  "jobs": [
   {
-   "id": "amazon:10621725",
-   "title": "Investigation Specialist Sr, ABBizOps",
+   "id": "amazon:10624128",
+   "title": "Sr. Training Specialist, AI-First Tools, International Seller Growth",
    "company": "Amazon",
    "companyId": "amazon",
    "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
    "languages": [],
    "area": "nanakramguda",
    "areaFrom": "company",
-   "posted": "2026-12-07",
-   "url": "https://www.amazon.jobs/en/jobs/10621725/investigation-specialist-sr-abbizops",
+   "posted": "2026-12-09",
+   "url": "https://www.amazon.jobs/en/jobs/10624128/sr-training-specialist-ai-first-tools-international-seller-growth",
+   "roleId": "aiops",
+   "source": "amazon",
+   "years": 5,
+   "ai": "title",
+   "openings": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "amazon:10624113",
+   "title": "Business Analyst I, ROC Analytics",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-09",
+   "url": "https://www.amazon.jobs/en/jobs/10624113/business-analyst-i-roc-analytics",
+   "roleId": "ops",
+   "source": "amazon",
+   "years": 1,
+   "openings": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "amazon:10611081",
+   "title": "Investigation Specialist II - ES, Flex Investigations and Offboarding",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [
+    "Spanish"
+   ],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-08",
+   "url": "https://www.amazon.jobs/en/jobs/10611081/investigation-specialist-ii-es-flex-investigations-and-offboarding",
    "roleId": "ts",
    "source": "amazon",
    "years": null,
+   "openings": 2,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "workday:R-798882",
+   "title": "Anti-Money Laundering - Senior Associate",
+   "company": "State Street",
+   "companyId": "statestreet",
+   "location": "2 Locations · /job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
+   "languages": [],
+   "area": "knowledgecity",
+   "areaFrom": "company",
+   "posted": "2026-12-08",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
+   "roleId": "aml",
+   "source": "workday",
+   "years": null,
    "openings": 1,
-   "firstSeen": "2026-12-07"
+   "firstSeen": "2026-10-23"
+  },
+  {
+   "id": "capgemini:543891-en_GB_SAPBTP",
+   "title": "Application Packaging",
+   "company": "Capgemini",
+   "companyId": "capgemini",
+   "location": "Bangalore, Bhubaneswar, Chennai (ex Madras), Gandhinagar, Gurgaon, Hyderabad, Kanchipuram, Kolkata (ex Calcutta), Mumbai, Navi Mumbai, Noida, Pune, Salem, Tiruchirapalli",
+   "languages": [],
+   "area": "gachibowli",
+   "areaFrom": "company",
+   "posted": "2026-12-08",
+   "url": "https://careers.capgemini.com/job/Bangalore-Application-Packaging/1464118333/?feedId=388633&utm_source=CareerSite&tcsource=apply",
+   "roleId": "aidata",
+   "source": "capgemini",
+   "years": null,
+   "ai": "title",
+   "openings": 1,
+   "firstSeen": "2026-12-09"
   },
   {
    "id": "amazon:10611100",
@@ -152,7 +226,7 @@
    "roleId": "risk",
    "source": "amazon",
    "years": 2,
-   "openings": 2,
+   "openings": 1,
    "firstSeen": "2026-12-07"
   },
   {
@@ -170,25 +244,26 @@
    "source": "amazon",
    "years": null,
    "ai": "title",
-   "openings": 4,
+   "openings": 3,
    "firstSeen": "2026-12-07"
   },
   {
-   "id": "workday:R-798882",
-   "title": "Anti-Money Laundering - Senior Associate",
+   "id": "workday:R-796656",
+   "title": "AI Governance Specialist, AVP",
    "company": "State Street",
    "companyId": "statestreet",
-   "location": "2 Locations · /job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
+   "location": "Hyderabad, India · /job/Hyderabad-India/AI-Governance-Specialist--AVP_R-796656",
    "languages": [],
    "area": "knowledgecity",
    "areaFrom": "company",
-   "posted": "2026-12-07",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
-   "roleId": "aml",
+   "posted": "2026-12-05",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/AI-Governance-Specialist--AVP_R-796656",
+   "roleId": "aigov",
    "source": "workday",
    "years": null,
+   "ai": "title",
    "openings": 1,
-   "firstSeen": "2026-10-23"
+   "firstSeen": "2026-12-07"
   },
   {
    "id": "amazon:10620864",
@@ -265,24 +340,6 @@
    "firstSeen": "2026-12-07"
   },
   {
-   "id": "workday:R-796656",
-   "title": "AI Governance Specialist, AVP",
-   "company": "State Street",
-   "companyId": "statestreet",
-   "location": "Hyderabad, India · /job/Hyderabad-India/AI-Governance-Specialist--AVP_R-796656",
-   "languages": [],
-   "area": "knowledgecity",
-   "areaFrom": "company",
-   "posted": "2026-12-04",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/AI-Governance-Specialist--AVP_R-796656",
-   "roleId": "aigov",
-   "source": "workday",
-   "years": null,
-   "ai": "title",
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
    "id": "workday:R-800755",
    "title": "Business Analyst - Alpha Product, AVP",
    "company": "State Street",
@@ -291,7 +348,7 @@
    "languages": [],
    "area": "knowledgecity",
    "areaFrom": "company",
-   "posted": "2026-12-03",
+   "posted": "2026-12-04",
    "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Business-Analyst---Alpha-Product--AVP_R-800755",
    "roleId": "ops",
    "source": "workday",
@@ -416,23 +473,6 @@
    "roleId": "risk",
    "source": "amazon",
    "years": null,
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10606593",
-   "title": "Business Analyst, Return Policy",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-11-16",
-   "url": "https://www.amazon.jobs/en/jobs/10606593/business-analyst-return-policy",
-   "roleId": "ops",
-   "source": "amazon",
-   "years": 2,
    "openings": 1,
    "firstSeen": "2026-12-07"
   }
