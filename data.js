@@ -23,7 +23,7 @@ window.PROFILE_DATA = {
   // except those kept for one role's resume (`resumeOnlyFor`) or kept off every resume (`onResume: false`).
   universalResume: {
     headline: "Compliance & Risk Professional | Trust & Safety | Investigations | Audit | Process Improvement",
-    summary: "Compliance, risk and Trust & Safety professional with 3+ years at Amazon and in technical support in Hyderabad. Audited 150+ transactions and policy enforcement decisions a week against SOPs, investigated high-risk violations and account-level risk signals with a 98% audit-ready evidence rate, and resolved critical seller escalations within 24-hour SLAs. Finds control gaps and fixes processes through root cause analysis, reports metrics to operations leadership using SQL, Advanced Excel and Power BI, and is trained in Lean Six Sigma. Upskilling in Responsible AI, AI safety, prompt engineering and AI workflow automation with Claude Code.",
+    summary: "Compliance, risk and Trust & Safety professional with 3+ years at Amazon and in technical support in Hyderabad. Audited 150+ transactions and policy enforcement decisions a week against SOPs, investigated high-risk violations and account-level risk signals with a 98% audit-ready evidence rate, and resolved critical seller escalations within 24-hour SLAs. Finds control gaps and fixes processes through root cause analysis, reports metrics to operations leadership using SQL, Advanced Excel and Power BI, and is trained in Lean Six Sigma. Upskilling in prompt engineering and AI workflow automation with Claude Code.",
   },
 
   results: [
@@ -137,14 +137,14 @@ window.PROFILE_DATA = {
     { id: "claude", label: "Claude & Claude Code (no-code)", group: "ai", have: true, aliases: ["claude", "claude code", "llm", "genai"] },
     { id: "automation", label: "AI agents & automations", resume: "AI agents, skills & workflow automation", group: "ai", have: true, aliases: ["automation", "agents", "ai automation"] },
     { id: "aigov", label: "AI governance frameworks", group: "ai", have: true, aliases: ["ai governance", "governance"], resumeOnlyFor: ["aigov"] },
-    { id: "rai", label: "Responsible AI & AI safety", group: "ai", have: true, aliases: ["responsible ai", "ai safety", "ai ethics"] },
+    { id: "rai", label: "Responsible AI & AI safety", group: "ai", have: true, resumeOnlyFor: ["aigov"], aliases: ["responsible ai", "ai safety", "ai ethics"] },
     { id: "llmeval", label: "LLM evaluation & red-teaming", group: "ai", have: false, aliases: ["llm evaluation", "red teaming", "rlhf", "rubric", "evaluation"], time: "3–4 days", how: "Build a 50-prompt evaluation set and score two models" },
     { id: "nist", label: "NIST AI RMF & ISO 42001", group: "ai", have: false, aliases: ["nist", "ai rmf", "iso 42001", "42001"], time: "1 week", how: "Free NIST documents, or ISO 42001 Foundation" },
     { id: "workflow", label: "Zapier / n8n workflows", group: "ai", have: false, aliases: ["zapier", "n8n", "make.com", "power automate"], time: "2–3 days", how: "Free tiers; automate one real task end to end" },
     { id: "aigp", label: "IAPP AIGP certificate", group: "ai", have: false, aliases: ["aigp", "iapp"], time: "4–6 weeks", how: "About 30–40 hours of study, exam about ₹55–70k" },
 
     { id: "escalations", label: "Escalations within SLA", group: "work", have: true, aliases: ["escalations", "sla", "escalation"] },
-    { id: "docs", label: "Case documentation & SOP writing", group: "work", have: true, aliases: ["documentation", "knowledge base", "case management"] },
+    { id: "docs", label: "Case documentation & SOP writing", resume: "Case documentation", group: "work", have: true, aliases: ["documentation", "knowledge base", "case management"] },
     { id: "stakeholders", label: "Cross-functional stakeholders", group: "work", have: true, aliases: ["stakeholder", "cross functional", "collaboration"] },
   ],
 
@@ -169,7 +169,7 @@ window.PROFILE_DATA = {
       jobTitles: ["trust and safety", "trust & safety", "investigation specialist", "investigations specialist", "investigator, trust", "policy enforcement", "content policy", "content moderation", "content moderator", "policy specialist", "content review", "integrity", "abuse", "brand protection", "safety specialist"],
       certSuggestion: "Prompt Engineering certificate (you have it)",
       resumeHeadline: "Trust & Safety Analyst | Policy Enforcement | Risk Investigations",
-      resumeSummary: "Trust & Safety and policy enforcement professional with 3+ years at Amazon and in technical support in Hyderabad. Audited 150+ enforcement decisions a week against SOPs, investigated policy violations and account-level risk signals, and resolved critical seller escalations within 24-hour SLAs. Uses SQL and Excel for trend analysis and root cause analysis, and is building skills in AI safety, Responsible AI and prompt engineering.",
+      resumeSummary: "Trust & Safety and policy enforcement professional with 3+ years at Amazon and in technical support in Hyderabad. Audited 150+ enforcement decisions a week against SOPs, investigated policy violations and account-level risk signals, and resolved critical seller escalations within 24-hour SLAs. Uses SQL and Excel for trend analysis and root cause analysis, and is building skills in prompt engineering.",
       titleTerms: ["trust & safety", "policy enforcement", "investigation"],
       bulletFocus: ["policy", "investigat", "violation", "enforcement", "risk"],
       certTerms: ["Prompt Engineering", "TSPA", "Green Belt"],
@@ -371,7 +371,7 @@ window.PROFILE_DATA = {
       jobTitles: ["data associate", "annotation", "annotator", "ai trainer", "llm", "data quality", "rater", "evaluation", "agi", "language data", "ai data", "quality specialist, ai"],
       certSuggestion: "Prompt Engineering certificate (you have it)",
       resumeHeadline: "AI Data Quality Specialist | LLM Evaluation | Prompt Engineering",
-      resumeSummary: "Quality and compliance auditor with 3+ years at Amazon and in technical support in Hyderabad, now focused on AI data quality. Audited 150+ decisions a week against detailed guidelines with a 98% audit-ready rate and used root cause analysis to fix recurring errors. Skilled in prompt engineering and Claude Code, with training in Responsible AI and AI safety.",
+      resumeSummary: "Quality and compliance auditor with 3+ years at Amazon and in technical support in Hyderabad, now focused on AI data quality. Audited 150+ decisions a week against detailed guidelines with a 98% audit-ready rate and used root cause analysis to fix recurring errors. Skilled in prompt engineering and Claude Code.",
       titleTerms: ["ai data", "llm", "evaluation", "prompt"],
       bulletFocus: ["audit", "quality", "defect", "root cause"],
       certTerms: ["Prompt Engineering", "Claude"],
