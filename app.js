@@ -484,15 +484,27 @@
     skills.forEach(function (s) { lines.push(s); });
     lines.push("");
 
+    // Company first. Back-to-back jobs at the same company sit under one company line with the total dates,
+    // and each job title then carries its own dates. A blank line ends each company.
     lines.push("WORK EXPERIENCE");
+    var groups = [];
     DATA.experience.forEach(function (job) {
-      lines.push(job.role + " | " + job.company + ", " + job.place + " | " + job.start + " – " + job.end);
-      var pts = job.points.slice();
-      pts.sort(function (a, b) {
-        function hits(t) { var l = t.toLowerCase(); return focus.filter(function (f) { return l.indexOf(f) !== -1; }).length; }
-        return hits(b) - hits(a);
+      var last = groups[groups.length - 1];
+      if (last && last.company === job.company && last.place === job.place) last.jobs.push(job);
+      else groups.push({ company: job.company, place: job.place, jobs: [job] });
+    });
+    groups.forEach(function (g) {
+      var newest = g.jobs[0], oldest = g.jobs[g.jobs.length - 1];
+      lines.push(g.company + ", " + g.place + " | " + oldest.start + " – " + newest.end);
+      g.jobs.forEach(function (job) {
+        lines.push(g.jobs.length > 1 ? job.role + " | " + job.start + " – " + job.end : job.role);
+        var pts = job.points.slice();
+        pts.sort(function (a, b) {
+          function hits(t) { var l = t.toLowerCase(); return focus.filter(function (f) { return l.indexOf(f) !== -1; }).length; }
+          return hits(b) - hits(a);
+        });
+        pts.forEach(function (pt) { lines.push("• " + pt); });
       });
-      pts.forEach(function (pt) { lines.push("• " + pt); });
       lines.push("");
     });
 
@@ -1571,11 +1583,18 @@
   }
 
   function resumeHtml(text) {
+    var section = "", startsEntry = false;
     var body = esc(text).split("\n").map(function (line, i) {
       if (i === 0) return '<h1 style="font-size:18pt;margin:0">' + line + '</h1>';
-      if (/^[A-Z][A-Z &]+$/.test(line)) return '<h2 style="font-size:12pt;margin:14pt 0 4pt;border-bottom:1px solid #999">' + line + '</h2>';
+      if (/^[A-Z][A-Z &]+$/.test(line)) { section = line; startsEntry = true; return '<h2 style="font-size:12pt;margin:14pt 0 4pt;border-bottom:1px solid #999">' + line + '</h2>'; }
       if (/^• /.test(line)) return '<p style="margin:0 0 2pt 14pt;text-indent:-10pt">' + line + '</p>';
-      if (!line) return '';
+      if (!line) { startsEntry = true; return ''; }
+      if (section === "WORK EXPERIENCE") {
+        var parts = line.split(" | "), first = startsEntry;
+        var dates = parts[1] ? ' &nbsp;|&nbsp; ' + parts[1] : '';
+        startsEntry = false;
+        return first ? '<p style="margin:6pt 0 1pt"><b>' + parts[0] + '</b>' + dates + '</p>' : '<p style="margin:2pt 0 1pt"><i>' + parts[0] + '</i>' + dates + '</p>';
+      }
       return '<p style="margin:0 0 2pt">' + line + '</p>';
     }).join("\n");
     return '<!doctype html><html><head><meta charset="utf-8"><title>Shraddha Biswas Resume</title></head>' +
@@ -1656,7 +1675,7 @@
     var p = DATA.person;
     var doc = new JsPDF({ unit: "pt", format: "a4", compress: true });
     var pageW = doc.internal.pageSize.getWidth(), pageH = doc.internal.pageSize.getHeight();
-    var margin = 40, width = pageW - 2 * margin, right = pageW - margin;
+    var margin = 36, width = pageW - 2 * margin, right = pageW - margin;
     var lead = pt * 1.3;
     var ink = "#111111", soft = "#4a4a4a";
     var lines = pdfSafe(text).split("\n");
@@ -1707,14 +1726,20 @@
       });
     }
     // Title and dates on one line, the employer under it.
-    function stackedRow(title, where, date) {
+    // Work experience: the company in bold with its dates, then each job title in italics.
+    function companyRow(name, date) {
       room(lead * 3);
       setFont("bold");
-      doc.text(title, margin, y);
-      setFont("normal", pt, soft);
-      doc.text(date, right, y, { align: "right" });
+      doc.text(name, margin, y);
+      if (date) { setFont("normal", pt, soft); doc.text(date, right, y, { align: "right" }); }
+      setFont("normal");
       y += lead;
-      doc.text(where, margin, y);
+    }
+    function roleRow(title, date) {
+      room(lead * 2);
+      setFont("italic");
+      doc.text(title, margin, y);
+      if (date) { setFont("italic", pt, soft); doc.text(date, right, y, { align: "right" }); }
       setFont("normal");
       y += lead;
     }
@@ -1756,27 +1781,22 @@
     });
     y += lead * 0.9;
 
-    // If any job line is too long to share a line with its dates, stack every job's employer under its title.
-    var stacked = false, inJobs = false;
+    // In work experience, the first line after the heading or a blank line is a company; the rest are job titles.
+    var startsEntry = false, afterBullet = false;
     lines.slice(3).forEach(function (l) {
-      if (/^[A-Z][A-Z &]{3,}$/.test(l.trim())) inJobs = l.trim() === "WORK EXPERIENCE";
-      var parts = l.split(" | ");
-      if (!inJobs || parts.length !== 3) return;
-      setFont("bold");
-      var w = doc.getTextWidth(parts[0] + " ");
-      setFont("normal");
-      if (w + doc.getTextWidth("| " + parts[1]) + doc.getTextWidth(parts[2]) + 14 > width) stacked = true;
-    });
-
-    lines.slice(3).forEach(function (l) {
-      if (!l.trim()) { y += pt * 0.3; return; }
-      if (/^[A-Z][A-Z &]{3,}$/.test(l.trim())) { section = l.trim(); heading(section); return; }
-      if (/^• /.test(l)) { bullet(l.slice(2)); return; }
+      if (!l.trim()) { y += pt * 0.3; startsEntry = true; afterBullet = false; return; }
+      if (/^[A-Z][A-Z &]{3,}$/.test(l.trim())) { section = l.trim(); heading(section); startsEntry = true; return; }
+      if (/^• /.test(l)) { bullet(l.slice(2)); afterBullet = true; return; }
       var parts = l.split(" | ");
       var colon = l.indexOf(": ");
       if (section === "SKILLS" && colon > 0) { row(l.slice(0, colon + 1), l.slice(colon + 2)); return; }
-      if (parts.length === 3 && stacked && section !== "EDUCATION") { stackedRow(parts[0], parts[1], parts[2]); return; }
-      if (parts.length === 3) { row(parts[0], "| " + parts[1], parts[2]); if (section !== "EDUCATION") y += pt * 0.1; return; }
+      if (section === "WORK EXPERIENCE") {
+        if (startsEntry) companyRow(parts[0], parts[1]);
+        else { if (afterBullet) y += pt * 0.2; roleRow(parts[0], parts[1]); }
+        startsEntry = false; afterBullet = false;
+        return;
+      }
+      if (parts.length === 3) { row(parts[0], "| " + parts[1], parts[2]); return; }
       if (section === "PROJECTS" && parts.length === 2) { row(parts[0], "| " + parts[1]); return; }
       row("", l);
     });
