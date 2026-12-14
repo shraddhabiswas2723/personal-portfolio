@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-09T06:58:20.047Z",
+ "updated": "2026-12-14T02:15:17.185Z",
  "sources": [
   {
    "name": "Amazon",
    "ok": true,
-   "count": 57
+   "count": 58
   },
   {
    "name": "Microsoft",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "HSBC",
@@ -18,14 +19,14 @@
   },
   {
    "name": "The Hartford",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 2
   },
   {
    "name": "DBS Tech India",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "Teleperformance",
@@ -39,9 +40,8 @@
   },
   {
    "name": "State Street",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 3
   },
   {
    "name": "Novartis",
@@ -79,7 +79,7 @@
    "name": "JPMorgan Chase",
    "ok": false,
    "count": 0,
-   "error": "HTTP 302"
+   "error": "no Hyderabad location facet (keys: SearchId, Keyword, CorrectedKeyword, UseExactKeywordFlag, SuggestedKeyword, Exec)"
   },
   {
    "name": "Google",
@@ -99,10 +99,63 @@
   {
    "name": "Capgemini",
    "ok": true,
-   "count": 1
+   "count": 0
   }
  ],
  "jobs": [
+  {
+   "id": "workday:R2628053",
+   "title": "Insurance Claims Business Analyst",
+   "company": "The Hartford",
+   "companyId": "hartford",
+   "location": "India GCC-Puppalaguda Village · /job/India-GCC-Puppalaguda-Village/Insurance-Claims-Business-Analyst_R2628053",
+   "languages": [],
+   "area": "gachibowli",
+   "areaFrom": "posting",
+   "posted": "2026-12-11",
+   "url": "https://thehartford.wd5.myworkdayjobs.com/en-US/Careers_External/job/India-GCC-Puppalaguda-Village/Insurance-Claims-Business-Analyst_R2628053",
+   "roleId": "ops",
+   "source": "workday",
+   "years": null,
+   "openings": 1,
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "amazon:10604238",
+   "title": "Business Analyst II, SPTO Tools, Systems and Automation",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-10",
+   "url": "https://www.amazon.jobs/en/jobs/10604238/business-analyst-ii-spto-tools-systems-and-automation",
+   "roleId": "ops",
+   "source": "amazon",
+   "years": 5,
+   "openings": 2,
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "amazon:10611086",
+   "title": "Investigation Specialist II - PT, Flex Investigations and Offboarding",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [
+    "Portuguese"
+   ],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-09",
+   "url": "https://www.amazon.jobs/en/jobs/10611086/investigation-specialist-ii-pt-flex-investigations-and-offboarding",
+   "roleId": "ts",
+   "source": "amazon",
+   "years": null,
+   "openings": 1,
+   "firstSeen": "2026-12-14"
+  },
   {
    "id": "amazon:10624128",
    "title": "Sr. Training Specialist, AI-First Tools, International Seller Growth",
@@ -139,6 +192,24 @@
    "firstSeen": "2026-12-09"
   },
   {
+   "id": "amazon:10624198",
+   "title": "Associate II, ML Data Operations, GO-AI Operations",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad - Virtual · Hyderabad - Virtual",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-09",
+   "url": "https://www.amazon.jobs/en/jobs/10624198/associate-ii-ml-data-operations-go-ai-operations",
+   "roleId": "aiops",
+   "source": "amazon",
+   "years": null,
+   "ai": "title",
+   "openings": 2,
+   "firstSeen": "2026-12-14"
+  },
+  {
    "id": "amazon:10611081",
    "title": "Investigation Specialist II - ES, Flex Investigations and Offboarding",
    "company": "Amazon",
@@ -155,24 +226,6 @@
    "source": "amazon",
    "years": null,
    "openings": 2,
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "capgemini:543891-en_GB_SAPBTP",
-   "title": "Application Packaging",
-   "company": "Capgemini",
-   "companyId": "capgemini",
-   "location": "Bangalore, Bhubaneswar, Chennai (ex Madras), Gandhinagar, Gurgaon, Hyderabad, Kanchipuram, Kolkata (ex Calcutta), Mumbai, Navi Mumbai, Noida, Pune, Salem, Tiruchirapalli",
-   "languages": [],
-   "area": "gachibowli",
-   "areaFrom": "company",
-   "posted": "2026-12-08",
-   "url": "https://careers.capgemini.com/job/Bangalore-Application-Packaging/1464118333/?feedId=388633&utm_source=CareerSite&tcsource=apply",
-   "roleId": "aidata",
-   "source": "capgemini",
-   "years": null,
-   "ai": "title",
-   "openings": 1,
    "firstSeen": "2026-12-09"
   },
   {
@@ -208,41 +261,6 @@
    "roleId": "ts",
    "source": "amazon",
    "years": null,
-   "openings": 3,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10621767",
-   "title": "Risk Specialist I, Transportation Controllership",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-12-07",
-   "url": "https://www.amazon.jobs/en/jobs/10621767/risk-specialist-i-transportation-controllership",
-   "roleId": "risk",
-   "source": "amazon",
-   "years": 2,
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10616230",
-   "title": "Associate, ML Data Operations, GO-AI Operations",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad - Virtual · Hyderabad - Virtual",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-12-07",
-   "url": "https://www.amazon.jobs/en/jobs/10616230/associate-ml-data-operations-go-ai-operations",
-   "roleId": "aiops",
-   "source": "amazon",
-   "years": null,
-   "ai": "title",
    "openings": 3,
    "firstSeen": "2026-12-07"
   },
@@ -339,23 +357,6 @@
    "firstSeen": "2026-12-07"
   },
   {
-   "id": "workday:R-800755",
-   "title": "Business Analyst - Alpha Product, AVP",
-   "company": "State Street",
-   "companyId": "statestreet",
-   "location": "Hyderabad, India · /job/Hyderabad-India/Business-Analyst---Alpha-Product--AVP_R-800755",
-   "languages": [],
-   "area": "knowledgecity",
-   "areaFrom": "company",
-   "posted": "2026-12-04",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Business-Analyst---Alpha-Product--AVP_R-800755",
-   "roleId": "ops",
-   "source": "workday",
-   "years": null,
-   "openings": 1,
-   "firstSeen": "2026-11-11"
-  },
-  {
    "id": "amazon:10614693",
    "title": "Risk Specialist I, AWS Payments and Fraud Prevention",
    "company": "Amazon",
@@ -387,23 +388,6 @@
    "roleId": "aml",
    "source": "oracle",
    "years": null,
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10616235",
-   "title": "Business Analyst II, SPTO Tools, Systems and Automation",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-11-30",
-   "url": "https://www.amazon.jobs/en/jobs/10616235/business-analyst-ii-spto-tools-systems-and-automation",
-   "roleId": "ops",
-   "source": "amazon",
-   "years": 5,
    "openings": 1,
    "firstSeen": "2026-12-07"
   },
@@ -459,38 +443,22 @@
    "firstSeen": "2026-12-07"
   },
   {
-   "id": "workday:WD88434",
-   "title": "Associate, Data Analyst / Business Analyst, Data Chapter",
-   "company": "DBS Tech India",
-   "companyId": "dbs",
-   "location": "Hyderabad - DTI Waverock SEZ · /job/Hyderabad---DTI-Waverock-SEZ/Associate--Data-Analyst---Business-Analyst--Data-Chapter_WD88434",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "posting",
-   "posted": "2026-11-21",
-   "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate--Data-Analyst---Business-Analyst--Data-Chapter_WD88434",
-   "roleId": "ops",
-   "source": "workday",
-   "years": null,
-   "openings": 1,
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "amazon:10606883",
-   "title": "Risk Specialist I, WW - Ops Finance - Transportation Controllership",
+   "id": "amazon:10611254",
+   "title": "Associate, ML Data Operations, GO-AI Operations",
    "company": "Amazon",
    "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad - Virtual · Hyderabad - Virtual",
    "languages": [],
    "area": "nanakramguda",
    "areaFrom": "company",
-   "posted": "2026-11-18",
-   "url": "https://www.amazon.jobs/en/jobs/10606883/risk-specialist-i-ww-ops-finance-transportation-controllership",
-   "roleId": "risk",
+   "posted": "2026-11-23",
+   "url": "https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations",
+   "roleId": "aiops",
    "source": "amazon",
    "years": null,
-   "openings": 1,
-   "firstSeen": "2026-12-07"
+   "ai": "title",
+   "openings": 2,
+   "firstSeen": "2026-12-14"
   }
  ]
 }
