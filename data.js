@@ -102,6 +102,7 @@ window.PROFILE_DATA = {
 
   skillGroups: [
     { id: "compliance", label: "Compliance & risk" },
+    { id: "privacy", label: "Data privacy (basic understanding)" },
     { id: "data", label: "Data & reporting" },
     { id: "ai", label: "AI" },
     { id: "work", label: "Ways of working" },
@@ -131,6 +132,14 @@ window.PROFILE_DATA = {
     { id: "excel", label: "Excel (basics)", resume: "MS Excel", group: "data", have: true, aliases: ["excel", "vlookup", "pivot tables"] },
     { id: "powerbi", label: "Power BI", group: "data", have: true, aliases: ["power bi", "powerbi"] },
     { id: "analysis", label: "Data analysis & reporting", group: "data", have: true, aliases: ["data analysis", "reporting", "mis", "analytics"] },
+    { id: "records", label: "Record searching", group: "data", have: true, aliases: ["record searching", "record search", "records research"] },
+    { id: "verification", label: "Data validation & verification", group: "data", have: true, aliases: ["data validation", "data verification", "validation", "verification"] },
+
+    { id: "privacy", label: "Data privacy concepts", group: "privacy", have: true, aliases: ["data privacy", "privacy"] },
+    { id: "dsar", label: "DSAR (Data Subject Access Requests)", group: "privacy", have: true, aliases: ["dsar", "data subject access request", "data subject request", "subject access request"] },
+    { id: "accessreq", label: "Data access requests", group: "privacy", have: true, aliases: ["data access request", "access request"] },
+    { id: "deletionreq", label: "Data deletion requests", group: "privacy", have: true, aliases: ["data deletion request", "deletion request", "right to erasure"] },
+    { id: "gdpr", label: "GDPR & privacy compliance fundamentals", group: "privacy", have: true, aliases: ["gdpr", "privacy compliance", "data protection"] },
     { id: "pl300", label: "Power BI certificate (PL-300)", group: "data", have: false, aliases: ["pl-300", "pl300"], time: "3–4 weeks", how: "Free Microsoft Learn prep, exam about ₹4,800" },
 
     { id: "prompt", label: "Prompt engineering", group: "ai", have: true, aliases: ["prompt engineering", "prompting", "prompts"] },

@@ -1676,7 +1676,7 @@
     var doc = new JsPDF({ unit: "pt", format: "a4", compress: true });
     var pageW = doc.internal.pageSize.getWidth(), pageH = doc.internal.pageSize.getHeight();
     var margin = 36, width = pageW - 2 * margin, right = pageW - margin;
-    var lead = pt * 1.3;
+    var lead = pt * 1.25;
     var ink = "#111111", soft = "#4a4a4a";
     var lines = pdfSafe(text).split("\n");
     var y = margin + pt * 2;
