@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T02:15:17.185Z",
+ "updated": "2026-12-15T07:13:10.004Z",
  "sources": [
   {
    "name": "Amazon",
    "ok": true,
-   "count": 58
+   "count": 61
   },
   {
    "name": "Microsoft",
@@ -30,18 +30,21 @@
   },
   {
    "name": "Teleperformance",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "Concentrix",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "State Street",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "Novartis",
@@ -103,6 +106,60 @@
   }
  ],
  "jobs": [
+  {
+   "id": "amazon:10611102",
+   "title": "Investigation Specialist II - FR, Flex Investigations and Offboarding",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [
+    "French"
+   ],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-15",
+   "url": "https://www.amazon.jobs/en/jobs/10611102/investigation-specialist-ii-fr-flex-investigations-and-offboarding",
+   "roleId": "ts",
+   "source": "amazon",
+   "years": null,
+   "openings": 2,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "amazon:10628139",
+   "title": "Risk Specialist I, Transportation Controllership",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-14",
+   "url": "https://www.amazon.jobs/en/jobs/10628139/risk-specialist-i-transportation-controllership",
+   "roleId": "risk",
+   "source": "amazon",
+   "years": 2,
+   "openings": 1,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "amazon:10594573",
+   "title": "Data Associate, GROCERY ECO",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-14",
+   "url": "https://www.amazon.jobs/en/jobs/10594573/data-associate-grocery-eco",
+   "roleId": "aidata",
+   "source": "amazon",
+   "years": null,
+   "ai": "title",
+   "openings": 1,
+   "firstSeen": "2026-12-15"
+  },
   {
    "id": "workday:R2628053",
    "title": "Insurance Claims Business Analyst",
@@ -441,24 +498,6 @@
    "years": null,
    "openings": 2,
    "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10611254",
-   "title": "Associate, ML Data Operations, GO-AI Operations",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad - Virtual · Hyderabad - Virtual",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-11-23",
-   "url": "https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations",
-   "roleId": "aiops",
-   "source": "amazon",
-   "years": null,
-   "ai": "title",
-   "openings": 2,
-   "firstSeen": "2026-12-14"
   }
  ]
 }
