@@ -154,6 +154,7 @@ window.PROFILE_DATA = {
 
     { id: "escalations", label: "Escalations within SLA", group: "work", have: true, aliases: ["escalations", "sla", "escalation"] },
     { id: "docs", label: "Case documentation & SOP writing", resume: "Case documentation", group: "work", have: true, aliases: ["documentation", "knowledge base", "case management"] },
+    { id: "jira", label: "Jira Service Management (ticketing)", resume: "Jira Service Management", group: "work", have: true, aliases: ["jira", "jira service management", "jsm", "ticketing", "ticketing tool"] },
     { id: "stakeholders", label: "Cross-functional stakeholders", group: "work", have: true, aliases: ["stakeholder", "cross functional", "collaboration"] },
   ],
 
