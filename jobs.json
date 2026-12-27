@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-15T07:13:10.004Z",
+ "updated": "2026-12-27T15:06:59.985Z",
  "sources": [
   {
    "name": "Amazon",
    "ok": true,
-   "count": 61
+   "count": 60
   },
   {
    "name": "Microsoft",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 0
   },
   {
    "name": "HSBC",
@@ -19,32 +18,29 @@
   },
   {
    "name": "The Hartford",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "DBS Tech India",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 3
   },
   {
    "name": "Teleperformance",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 4
   },
   {
    "name": "Concentrix",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 0
   },
   {
    "name": "State Street",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 1
   },
   {
    "name": "Novartis",
@@ -82,7 +78,7 @@
    "name": "JPMorgan Chase",
    "ok": false,
    "count": 0,
-   "error": "no Hyderabad location facet (keys: SearchId, Keyword, CorrectedKeyword, UseExactKeywordFlag, SuggestedKeyword, Exec)"
+   "error": "HTTP 302"
   },
   {
    "name": "Google",
@@ -101,11 +97,29 @@
   },
   {
    "name": "Capgemini",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "The operation was aborted due to timeout"
   }
  ],
  "jobs": [
+  {
+   "id": "google:101687548312462022",
+   "title": "Content Specialist, YouTube Trust and Safety",
+   "company": "Google",
+   "companyId": "google",
+   "location": "Hyderabad, Telangana, India",
+   "languages": [],
+   "area": "kondapur",
+   "areaFrom": "company",
+   "posted": "2026-12-21",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/101687548312462022-content-specialist-youtube-trust-and-safety",
+   "roleId": "ts",
+   "source": "google",
+   "years": null,
+   "openings": 1,
+   "firstSeen": "2026-12-27"
+  },
   {
    "id": "amazon:10611102",
    "title": "Investigation Specialist II - FR, Flex Investigations and Offboarding",
@@ -124,6 +138,57 @@
    "years": null,
    "openings": 2,
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "amazon:10629270",
+   "title": "Risk Specialist II, TERA",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-15",
+   "url": "https://www.amazon.jobs/en/jobs/10629270/risk-specialist-ii-tera",
+   "roleId": "risk",
+   "source": "amazon",
+   "years": 5,
+   "openings": 2,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "amazon:10629516",
+   "title": "Enterprise Operations Specialist, Amazon Leo Enterprise Customer Support",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "company",
+   "posted": "2026-12-15",
+   "url": "https://www.amazon.jobs/en/jobs/10629516/enterprise-operations-specialist-amazon-leo-enterprise-customer-support",
+   "roleId": "program",
+   "source": "amazon",
+   "years": 2,
+   "openings": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "workday:WD89874",
+   "title": "Associate , Legal & Compliance, Central Operation Office",
+   "company": "DBS Tech India",
+   "companyId": "dbs",
+   "location": "Hyderabad - DTI Waverock SEZ · /job/Hyderabad---DTI-Waverock-SEZ/Associate---Legal---Compliance--Central-Operation-Office_WD89874",
+   "languages": [],
+   "area": "nanakramguda",
+   "areaFrom": "posting",
+   "posted": "2026-12-15",
+   "url": "https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Hyderabad---DTI-Waverock-SEZ/Associate---Legal---Compliance--Central-Operation-Office_WD89874",
+   "roleId": "compliance",
+   "source": "workday",
+   "years": null,
+   "openings": 1,
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "amazon:10628139",
@@ -286,21 +351,21 @@
    "firstSeen": "2026-12-09"
   },
   {
-   "id": "workday:R-798882",
-   "title": "Anti-Money Laundering - Senior Associate",
-   "company": "State Street",
-   "companyId": "statestreet",
-   "location": "2 Locations · /job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
+   "id": "amazon:10621727",
+   "title": "Investigation Specialist Sr, ABBizOps",
+   "company": "Amazon",
+   "companyId": "amazon",
+   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
    "languages": [],
-   "area": "knowledgecity",
+   "area": "nanakramguda",
    "areaFrom": "company",
-   "posted": "2026-12-08",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Anti-Money-Laundering---Senior-Associate_R-798882",
-   "roleId": "aml",
-   "source": "workday",
+   "posted": "2026-12-07",
+   "url": "https://www.amazon.jobs/en/jobs/10621727/investigation-specialist-sr-abbizops",
+   "roleId": "ts",
+   "source": "amazon",
    "years": null,
    "openings": 1,
-   "firstSeen": "2026-10-23"
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "amazon:10611100",
@@ -319,184 +384,6 @@
    "source": "amazon",
    "years": null,
    "openings": 3,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "workday:R-796656",
-   "title": "AI Governance Specialist, AVP",
-   "company": "State Street",
-   "companyId": "statestreet",
-   "location": "Hyderabad, India · /job/Hyderabad-India/AI-Governance-Specialist--AVP_R-796656",
-   "languages": [],
-   "area": "knowledgecity",
-   "areaFrom": "company",
-   "posted": "2026-12-05",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/AI-Governance-Specialist--AVP_R-796656",
-   "roleId": "aigov",
-   "source": "workday",
-   "years": null,
-   "ai": "title",
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10620864",
-   "title": "Investigation Specialist-IT, PSME ABBO Verification Operations-Variable",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [
-    "Italian"
-   ],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-12-04",
-   "url": "https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable",
-   "roleId": "ts",
-   "source": "amazon",
-   "years": null,
-   "openings": 2,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10620861",
-   "title": "Investigation Specialist-ES, PSME ABBO Verification Operations-Variable",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [
-    "Spanish"
-   ],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-12-04",
-   "url": "https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable",
-   "roleId": "ts",
-   "source": "amazon",
-   "years": null,
-   "openings": 2,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10620858",
-   "title": "Investigation Specialist-DE, PSME ABBO Verification Operations-Variable",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [
-    "German"
-   ],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-12-04",
-   "url": "https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable",
-   "roleId": "ts",
-   "source": "amazon",
-   "years": null,
-   "openings": 8,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "eightfold:1970393557106741",
-   "title": "Data Analyst II",
-   "company": "Microsoft",
-   "companyId": "microsoft",
-   "location": "India, Telangana, Hyderabad",
-   "languages": [],
-   "area": "gachibowli",
-   "areaFrom": "company",
-   "posted": "2026-12-04",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106741",
-   "roleId": "ops",
-   "source": "eightfold",
-   "years": null,
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10614693",
-   "title": "Risk Specialist I, AWS Payments and Fraud Prevention",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-12-02",
-   "url": "https://www.amazon.jobs/en/jobs/10614693/risk-specialist-i-aws-payments-and-fraud-prevention",
-   "roleId": "risk",
-   "source": "amazon",
-   "years": 2,
-   "ai": "description",
-   "openings": 2,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "oracle:210811196",
-   "title": "Associate - GFCC Detect / Report (AML - Transaction Monitoring)",
-   "company": "JPMorgan Chase",
-   "companyId": "jpmorgan",
-   "location": "Hyderabad, Telangana, India",
-   "languages": [],
-   "area": "knowledgecity",
-   "areaFrom": "company",
-   "posted": "2026-12-01",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811196",
-   "roleId": "aml",
-   "source": "oracle",
-   "years": null,
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10615622",
-   "title": "Business Analyst I, Business assessment and reinforcement (BAR)",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-11-27",
-   "url": "https://www.amazon.jobs/en/jobs/10615622/business-analyst-i-business-assessment-and-reinforcement-bar",
-   "roleId": "ops",
-   "source": "amazon",
-   "years": 3,
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "amazon:10615339",
-   "title": "Risk Specialist I, WW Transportation Controllership",
-   "company": "Amazon",
-   "companyId": "amazon",
-   "location": "Hyderabad, Telangana, IND · IN, TS, Hyderabad · Hyderabad",
-   "languages": [],
-   "area": "nanakramguda",
-   "areaFrom": "company",
-   "posted": "2026-11-26",
-   "url": "https://www.amazon.jobs/en/jobs/10615339/risk-specialist-i-ww-transportation-controllership",
-   "roleId": "risk",
-   "source": "amazon",
-   "years": 2,
-   "openings": 1,
-   "firstSeen": "2026-12-07"
-  },
-  {
-   "id": "oracle:210811587",
-   "title": "GFCC Detect/Report Specialist - IV (AML - Transaction Monitoring)",
-   "company": "JPMorgan Chase",
-   "companyId": "jpmorgan",
-   "location": "Hyderabad, Telangana, India",
-   "languages": [],
-   "area": "knowledgecity",
-   "areaFrom": "company",
-   "posted": "2026-11-26",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811587",
-   "roleId": "aml",
-   "source": "oracle",
-   "years": null,
-   "openings": 2,
    "firstSeen": "2026-12-07"
   }
  ]
